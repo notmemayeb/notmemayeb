@@ -1,41 +1,18 @@
-# English
+# Hi, I'm Fedor 👋
 
-# Hey there, I'm Fedor. 👋
+Backend & platform engineer in Madrid. For the last two years I've built and run a real-time data platform in production:
 
-Welcome to my GitHub realm! I'm a backend sorcerer, specializing in Python 🐍, Django 🌐, and the art of crafting RESTful incantations. I also dabble in the arcane languages of Java ☕, PHP 💻, and the mystical trifecta of JavaScript, HTML, and CSS 🧙‍♂️.
+- **155+ data-source integrations** in Java, running on a fleet of **140 Docker containers across 12 Linux servers**
+- A **proxy pool service** (TypeScript, MongoDB) that benchmarks, scores and quarantines 4,300+ proxies and hands the best ones to consumers
+- The **observability** behind it: Grafana, Loki and Prometheus dashboards, heartbeats, and alerting through n8n
+- **Internal platform tooling**: a scenario-based test framework with CI-validated PRs, Jenkins pipelines as code, shared Maven builds, and an access-controlled config store with webhooks
 
-🏰 I currently reside in the enchanting city of Madrid, Spain, and my quest for knowledge continues at the Polytechnic University of Madrid 🎓.
+I also build full-stack apps with Next.js, React and tRPC.
 
-## 🔮 My Magical Arsenal
+I'm studying Information Systems Engineering at Universidad Politécnica de Madrid (expected 2028) while working full time.
 
-- 🪄 **Languages**: Python, Java, PHP, JavaScript
-- 🪙 **Frameworks**: Django, REST APIs
-- 🌌 **Web Spells**: HTML, CSS
-- 📚 **Studies**: Unraveling the mysteries at the Polytechnic University of Madrid
+**Stack:** Java · TypeScript · Node.js · Docker · MongoDB · PostgreSQL · Redis · Grafana/Loki/Prometheus · Jenkins · Next.js · React
 
-## 🪄 Casting Spells
+**Languages:** English · Spanish · Russian
 
-In the grand tradition of wizards, I'm always seeking to expand my spellbook 📖. If you have a quest, an enchanting project, or just want to chat about the mystical world of backend development, reach out to me through [Email](mailto:notmemaybeatwork@gmail.com) or visit my [LinkedIn](https://www.linkedin.com/in/fedor-kunin-015b9b254/) realm!
-
-Let's conjure and create magic together! 🪄🌟
-
-# Español
-
-# ¡Hola a todos, soy Fedor. 👋
-
-¡Bienvenidos a mi reino GitHub! Soy un mago del backend, especializado en Python 🐍, Django 🌐 y el arte de crear incantaciones RESTful. También me aventuro en los oscuros lenguajes de Java ☕, PHP 💻 y la trinidad mística de JavaScript, HTML y CSS 🧙‍♂️.
-
-🏰 Actualmente resido en la encantadora ciudad de Madrid, España, y mi búsqueda de conocimiento continúa en la Universidad Politécnica de Madrid 🎓.
-
-## 🔮 Mi Arsenal Mágico
-
-- 🪄 **Lenguajes**: Python, Java, PHP, JavaScript
-- 🪙 **Frameworks**: Django, REST APIs
-- 🌌 **Hechizos Web**: HTML, CSS
-- 📚 **Estudios**: Desentrañando los misterios en la Universidad Politécnica de Madrid
-
-## 🪄 Lanzando Hechizos
-
-Siguiendo la gran tradición de los magos, siempre busco expandir mi libro de hechizos 📖. Si tienes una búsqueda, un proyecto encantador o simplemente quieres charlar sobre el mundo místico del desarrollo backend, no dudes en contactarme a través de [Email](mailto:notmemaybeatwork@gmail.com) o visitar mi reino en [LinkedIn](https://www.linkedin.com/in/fedor-kunin-015b9b254/).
-
-¡Creemos magia juntos! 🪄🌟
+📫 [notmemaybeatwork@gmail.com](mailto:notmemaybeatwork@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fedor-kunin)
