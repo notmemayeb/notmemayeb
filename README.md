@@ -9,7 +9,7 @@ Backend engineer in Madrid. For nearly three years I've built and run a real-tim
 
 I also build full-stack apps with Next.js, React and tRPC.
 
-Currently building **[pulse](https://github.com/notmemayeb/pulse)**, an endpoint health monitor in Java 21 and Spring Boot.
+Currently building **[pulse](https://github.com/notmemayeb/pulse)**, an endpoint health monitor in Node.js and Fastify.
 
 **Stack:** Node.js · TypeScript · Fastify · Express · Java · Docker · MongoDB · PostgreSQL · Redis · Grafana/Loki/Prometheus · Jenkins · Next.js · React
 
