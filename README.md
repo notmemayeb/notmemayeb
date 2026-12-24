@@ -15,4 +15,4 @@ Currently building **[pulse](https://github.com/notmemayeb/pulse)**, an endpoint
 
 **Languages:** Spanish (native) · Russian (native) · English (fluent)
 
-📫 [notmemaybeatwork@gmail.com](mailto:notmemaybeatwork@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fedor-kunin)
+🌐 [notmemayeb.github.io](https://notmemayeb.github.io/) · 📫 [notmemaybeatwork@gmail.com](mailto:notmemaybeatwork@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fedor-kunin)
